@@ -22,6 +22,7 @@ jobs:
           [ -x "$(command -v brew)" ] || eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           echo "$(brew --prefix)/bin" >> "$GITHUB_PATH"
           brew tap 0x0bsod/tap "$PWD"
+          brew trust --formula 0x0bsod/tap/kolombo
       - run: brew style 0x0bsod/tap
       - run: brew audit --strict 0x0bsod/tap/kolombo
       - run: brew install 0x0bsod/tap/kolombo
