@@ -18,8 +18,10 @@ class Kolombo < Formula
   on_linux do
     depends_on arch: :x86_64
 
-    url "https://github.com/0x0BSoD/kolombo/releases/download/v1.1.0/kolombo-v1.1.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "acc5c9ea66a71cf6f599f0c93e4af6111c2cdd500e657d42b32b96d34a952aad"
+    on_intel do
+      url "https://github.com/0x0BSoD/kolombo/releases/download/v1.1.0/kolombo-v1.1.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "acc5c9ea66a71cf6f599f0c93e4af6111c2cdd500e657d42b32b96d34a952aad"
+    end
   end
 
   def install
