@@ -1,7 +1,6 @@
 class Kolombo < Formula
   desc "Terminal UI for exploring a Kubernetes cluster"
   homepage "https://github.com/0x0BSoD/kolombo"
-  version "1.1.0"
   license "MIT"
 
   on_macos do
